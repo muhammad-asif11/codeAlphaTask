@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width" />
+    <title>Image Gallery</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <h1 class="title">Image Gallery</h1>
+
+    <!-- Filters -->
+    <div class="filters">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="nature">Nature</button>
+      <button class="filter-btn" data-filter="animals">Animals</button>
+      <button class="filter-btn" data-filter="travel">Travel</button>
+      <button class="filter-btn" data-filter="codeAlpha">Code Alpha</button>
+    </div>
+
+    <!-- Gallery -->
+    <div class="gallery">
+      <img
+        src="images/davide-pietralunga.jpg"
+        class="gallery-item"
+        data-category="nature"
+      />
+      <img
+        src="images/markus-spiske.jpg"
+        class="gallery-item"
+        data-category="codeAlpha"
+      />
+      <img
+        src="images/codeAlpha-academy.jpg"
+        class="gallery-item"
+        data-category="codeAlpha"
+      />
+      
+      <img
+        src="images/nicole-wolf-.jpg"
+        class="gallery-item"
+        data-category="codeAlpha"
+      />
+      <img
+        src="images/thisisengineering.jpg"
+        class="gallery-item"
+        data-category="codeAlpha"
+      />
+      <img
+        src="images/girlBeauti.jpg"
+        class="gallery-item"
+        data-category="nature"
+      />
+      <img
+        src="images/clement-fusil.jpg"
+        class="gallery-item"
+        data-category="nature"
+      />
+      <img
+        src="images/johnson-martin.jpg"
+        class="gallery-item"
+        data-category="nature"
+      />
+      <img
+        src="images/studio-dekorasyon.jpg"
+        class="gallery-item"
+        data-category="nature"
+      />
+      <img
+        src="images/eva-darron.jpg"
+        class="gallery-item"
+        data-category="travel"
+      />
+      <img
+        src="images/felix-rostig.jpg"
+        class="gallery-item"
+        data-category="travel"
+      />
+      <img
+        src="images/yousef-alfuhigi.jpg"
+        class="gallery-item"
+        data-category="travel"
+      />
+      <img
+        src="images/dominik-lange.jpg"
+        class="gallery-item"
+        data-category="animals"
+      />
+      <img
+        src="images/philipp-pilz.jpg"
+        class="gallery-item"
+        data-category="animals"
+      />
+      <img
+        src="images/kar-ming-moo.jpg"
+        class="gallery-item"
+        data-category="animals"
+      />
+      <img
+        src="images/ray-hennessy.jpg"
+        class="gallery-item"
+        data-category="animals"
+      />
+    </div>
+
+    <!-- Lightbox -->
+    <div id="lightbox" class="lightbox">
+      <span id="closeBtn">&times;</span>
+      <img id="lightboxImage" />
+      <div class="controls">
+        <button id="prevBtn">Prev</button>
+        <button id="nextBtn">Next</button>
+      </div>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
